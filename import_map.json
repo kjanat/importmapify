@@ -8,13 +8,13 @@
 		"#src/map": "./src/map.ts",
 		"#src/mod": "./src/mod.ts",
 		"#src/types": "./src/types.ts",
-		"@types/bun": "npm:@types/bun@1.4.4",
+		"@types/bun": "npm:@types/bun@1.4.5",
 		"ansispeck": "jsr:@kjanat/ansispeck@0.4.3",
 		"ansispeck/": "jsr:/@kjanat/ansispeck@0.4.3/",
-		"bun": "npm:bun-types@1.4.4",
-		"bun:test": "npm:bun-types@1.4.4/test.d.ts",
-		"dreamcli": "jsr:@kjanat/dreamcli@5.4.0",
-		"dreamcli/": "jsr:/@kjanat/dreamcli@5.4.0/",
+		"bun": "npm:bun-types@1.4.5",
+		"bun:test": "npm:bun-types@1.4.5/test.d.ts",
+		"dreamcli": "jsr:@kjanat/dreamcli@5.7.0",
+		"dreamcli/": "jsr:/@kjanat/dreamcli@5.7.0/",
 		"sort-package-json": "npm:sort-package-json@4.1.0",
 		"sort-package-json/": "npm:/sort-package-json@4.1.0/",
 		"tsdown": "npm:tsdown@0.23.7",
@@ -22,7 +22,7 @@
 	},
 	"scopes": {
 		"./tests/": {
-			"dreamcli/testkit": "jsr:@kjanat/dreamcli@5.4.0/testkit"
+			"dreamcli/testkit": "jsr:@kjanat/dreamcli@5.7.0/testkit"
 		}
 	}
 }
