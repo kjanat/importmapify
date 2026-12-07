@@ -9,7 +9,7 @@
       },
       "devDependencies": {
         "@arethetypeswrong/core": "^0.18.5",
-        "@dprint/biome": "^0.15.8",
+        "@dprint/biome": "^0.16.0",
         "@dprint/markdown": "^0.29.1",
         "@kjanat/fmt": "^0.64.1",
         "@types/bun": "^1.4.5",
@@ -57,7 +57,7 @@
 
     "@braidai/lang": ["@braidai/lang@1.1.2", "", {}, "sha512-qBcknbBufNHlui137Hft8xauQMTZDKdophmLFv05r2eNmdIv/MlPuP4TdUknHG68UdWLgVZwgxVe735HzJNIwA=="],
 
-    "@dprint/biome": ["@dprint/biome@0.15.8", "", {}, "sha512-qLKqKVwEvU2ab2teznWdQWc1FWmBZtAkAP95Hgppdi5Hj+B994c++/oVEoXjSqMFubei6lHIsL64cHUB92Hhrw=="],
+    "@dprint/biome": ["@dprint/biome@0.16.1", "", {}, "sha512-2ahUxkiWX//gYDPxWF1MXco/Rj0ujqmu2/9ya93YxZ+us0VYtnvfTNY14ULzSxi4xguH2zkpwy6AcGGEMLS3Lg=="],
 
     "@dprint/markdown": ["@dprint/markdown@0.29.1", "", {}, "sha512-7X6GRUtZ734SKwl7ti55oI+riLmgyUDsW2YMWQbzFMcVO9GknBc6F5UO+KvClIKOVRzjFvwq3Anr8q35wGgG2A=="],
 
